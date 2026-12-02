@@ -107,7 +107,15 @@
         <h3>Default Gateway</h3>
         S1# config t <br>
         S1(config)# ip default-gateway *192.168.10.1*
-     </p>   
+     </p>
+     <h2>Prep for solo</h2>
+     <p>
+     <ol>
+        <li>Configure the IP's of PCs</li>
+        <li>Configure switch</li>
+        <li>Configure Router</li>
+        <li>Test pings</li>
+     </ol>
 
         
     
